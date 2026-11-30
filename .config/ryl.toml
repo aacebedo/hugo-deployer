@@ -1,6 +1,6 @@
 ignore = [
   ".boilerplate-answers.yaml",
-  ".mise/node_modules/",
+  ".config/mise/node_modules/",
   ".updatecli/manifests/",
   "charts/*/templates/",
 ]
