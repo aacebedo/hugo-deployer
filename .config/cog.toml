@@ -21,7 +21,7 @@ post_bump_hooks = [
   'podman push "$IMAGE_NAME:latest"',
   "git push",
   "git push origin {{version_tag}}",
-  "cog changelog --at {{version_tag}} --template full_hash > /tmp/cog-release-notes-{{version}}.md",
+  "cog --config .config/cog.toml changelog --at {{version_tag}} -t full_hash > /tmp/cog-release-notes-{{version}}.md",
   "gh release create {{version_tag}} --title {{version_tag}} --notes-file /tmp/cog-release-notes-{{version}}.md",
   "rm -f /tmp/cog-release-notes-{{version}}.md",
 ]
