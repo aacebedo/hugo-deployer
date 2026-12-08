@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v2.16.5](https://github.com/aacebedo/hugo-deployer/compare/982fbd3ee19216fc435d5d609fbfa3d3de4b88ee..v2.16.5) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) Update HUGO_VERSION in src/Dockerfile - ([982fbd3](https://github.com/aacebedo/hugo-deployer/commit/982fbd3ee19216fc435d5d609fbfa3d3de4b88ee)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v2.16.4](https://github.com/aacebedo/hugo-deployer/compare/e03ecad8526dc09bf5f50c226bd8cbf9f6667eab..v2.16.4) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) Update HUGO_VERSION in src/Dockerfile - ([e03ecad](https://github.com/aacebedo/hugo-deployer/commit/e03ecad8526dc09bf5f50c226bd8cbf9f6667eab)) - ci-actions-dep-updater[bot]
