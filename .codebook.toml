@@ -130,7 +130,7 @@ words = [
 ignore_paths = [
   ".boilerplate-answers.yaml",
   "CHANGELOG.md",
-  "cog.toml",
+  ".config/cog.toml",
   ".git/**",
   "REUSE.toml",
   "charts/hugo-deployer/tests/secrets_test.yaml",
