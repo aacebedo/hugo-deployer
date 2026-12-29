@@ -2,6 +2,14 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v2.16.7](https://github.com/aacebedo/hugo-deployer/compare/7f6b845d974cae2bd21ee4a3273355637a7330da..v2.16.7) - 2026-12-28
+#### Miscellaneous Chores
+- (**deps**) Update DART_SASS_VERSION in src/Dockerfile - ([adf8f18](https://github.com/aacebedo/hugo-deployer/commit/adf8f18c1cf13a82279085f3883aa1a04a6d89bf)) - ci-actions-dep-updater[bot]
+- (**deps**) Update HUGO_VERSION in src/Dockerfile - ([671995c](https://github.com/aacebedo/hugo-deployer/commit/671995cf862dd4475783bca657513dd2b27d78df)) - ci-actions-dep-updater[bot]
+- (**deps**) Update HUGO_VERSION in src/Dockerfile - ([7f6b845](https://github.com/aacebedo/hugo-deployer/commit/7f6b845d974cae2bd21ee4a3273355637a7330da)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v2.16.6](https://github.com/aacebedo/hugo-deployer/compare/4cdbcf3645946d60840b23fa1d280a219d9e333a..v2.16.6) - 2026-12-15
 #### Miscellaneous Chores
 - (**deps**) Update GO_VERSION in src/Dockerfile - ([c3b9e77](https://github.com/aacebedo/hugo-deployer/commit/c3b9e77b0a3311ae6be07b92053bfa17af2e1e65)) - ci-actions-dep-updater[bot]

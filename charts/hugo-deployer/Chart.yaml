@@ -2,7 +2,7 @@
 name: hugo-deployer
 apiVersion: v2
 
-version: 2.16.6
+version: 2.16.7
 
-appVersion: 2.16.6
+appVersion: 2.16.7
 description: A Helm chart for hugo-deployer
